@@ -11,7 +11,7 @@ Rectangle {
     property bool clickable: false
     property alias mouseArea: chipMouseArea
 
-    radius: 0
+    radius: 6
     color: clickable && chipMouseArea.containsMouse ? hoverColor : bgColor
     border.width: 1
     border.color: borderColor

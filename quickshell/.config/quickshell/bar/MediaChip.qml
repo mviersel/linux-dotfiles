@@ -17,7 +17,7 @@ Rectangle {
         return `${title} - ${artist}`;
     }
 
-    radius: 0
+    radius: 6
     color: rootShell.chipBg
     border.width: 1
     border.color: rootShell.barBorder
