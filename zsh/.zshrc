@@ -1,3 +1,4 @@
+export PATH="$HOME/.npm-global/bin:$PATH"
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
 # confirmations, etc.) must go above this block; everything else may go below.
@@ -8,6 +9,7 @@ export PATH="$PATH:/home/mrtn/.local/bin"
 export PATH="$HOME/.config/emacs/bin:$PATH"
 export PATH="$HOME/.local/share/qmk/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/usr/bin/ardia:$PATH"
 
 export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 
@@ -25,10 +27,15 @@ source ~/.config/zsh/git.sh
 source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
 source /usr/share/cachyos-zsh-config/cachyos-config.zsh
 
+# Fuzzy finder integration
+if command -v fzf >/dev/null 2>&1; then
+    source <(fzf --zsh)
+fi
+
 cl() {
   clear
   # echo "(y)=Yazi (t)=Tmux (v)=nVim"
-  fastfetch --config ~/.config/fastfetch/config.jsonc
+  # fastfetch --config ~/.config/fastfetch/config.jsonc
 }
 
 alias nightlight="redshift"
@@ -66,7 +73,7 @@ alias rebar="pkill waybar && waybar & disown"
 alias yayupdate="yay -Sua"
 
 # echo "(y)=Yazi (t)=Tmux (v)=nVim"
-fastfetch --config ~/.config/fastfetch/config.jsonc
+# fastfetch --config ~/.config/fastfetch/config.jsonc
 
 # if command -v tmux &> /dev/null && [ -z "$TMUX" ]; then
 #   tmux has-session -t home 2>/dev/null ||
@@ -99,9 +106,16 @@ fastfetch --config ~/.config/fastfetch/config.jsonc
 # export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
 
 # Initialize and attach tmux
-if [[ -o interactive && -z "${TMUX:-}" && -t 0 ]]; then
-    if command -v tmux &>/dev/null; then
-        tmux-init home
-        tmux attach-session -t "=home"
-    fi
+# if [[ -o interactive && -z "${TMUX:-}" && -t 0 ]]; then
+#     if command -v tmux &>/dev/null; then
+#         tmux-init home
+#         tmux attach-session -t "=home"
+#     fi
+# fi
+
+# Automatically start or attach to Herdr
+if [[ -o interactive && -t 0 && -t 1 ]] &&
+   [[ -z "$HERDR_ENV" && -z "$TMUX" ]] &&
+   command -v herdr >/dev/null 2>&1; then
+    herdr
 fi
