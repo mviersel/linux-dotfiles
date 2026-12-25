@@ -27,6 +27,18 @@
 - Use relevant skills when they improve task execution.
 - Avoid loading unrelated skills.
 
+## Custom Skills
+
+- Use architecture-review for architecture audits,
+  technical debt analysis and structural improvement plans.
+- Use graphify-project to initialize, inspect, ensure,
+  update or rebuild project knowledge graphs when requested.
+- Prefer an existing knowledge graph when it provides
+  relevant and reliable architectural context.
+- Do not automatically initialize Graphify for every project.
+- Keep architectural analysis separate from implementation.
+- Do not load unrelated skills unnecessarily.
+
 ## Graphify
 
 Use Graphify selectively to improve codebase
