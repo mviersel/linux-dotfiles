@@ -3,9 +3,9 @@ set -euo pipefail
 
 # Pas deze voorbeeldlijst aan naar je eigen standaardpackages.
 PACKAGES=(
-    requests
-    rich
-    python-dotenv
+    uv
+    graphifuyy
+    gputaskman
 )
 
 # 1. Controleer of Python 3 beschikbaar is.
