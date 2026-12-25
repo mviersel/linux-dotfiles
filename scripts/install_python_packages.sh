@@ -4,7 +4,7 @@ set -euo pipefail
 # Pas deze voorbeeldlijst aan naar je eigen standaardpackages.
 PACKAGES=(
     uv
-    graphifuyy
+    graphifyy
     gputaskman
 )
 
