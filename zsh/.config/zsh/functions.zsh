@@ -75,3 +75,7 @@ movr() {
 hyper() {
     v ~/.config/hypr/hyprland.lua
 }
+
+steamaudio(){
+    systemctl --user restart pipewire pipewire-pulse wireplumber
+}
