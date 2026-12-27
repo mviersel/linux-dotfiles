@@ -1,13 +1,17 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
     "logo": {
-        "type": "small",
+        // "type": "small",
+        "type": "kitty",
         // "type": "auto",
-        "source": "arch",
+        // "source": "arch",
+        "source": "~/.config/fastfetch/img/shodo-inspired-brush-natural.png",
+        "height": 14,
+        "position": "left",
         "padding": {
-            "top": 6,
-            "left": 8,
-            "right": 8
+            "top": 1,
+            "left": 4,
+            "right": 4
         },
         "color": {
             "1": "#aab2c0", //natural
@@ -28,6 +32,7 @@
         "key": {
             "type": "both",
             "width": 13
+            // "paddingLeft": 4
         },
         "size": {
             "maxPrefix": "GB",
@@ -35,8 +40,6 @@
         }
     },
     "modules": [
-        "break",
-        "break",
         "break",
         // {
         //     "type": "custom",
