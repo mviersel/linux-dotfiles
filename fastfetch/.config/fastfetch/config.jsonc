@@ -10,8 +10,8 @@
         "position": "left",
         "padding": {
             "top": 1,
-            "left": 4,
-            "right": 4
+            "left": 1,
+            "right": 1
         },
         "color": {
             "1": "#aab2c0", //natural
